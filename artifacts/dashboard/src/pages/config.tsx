@@ -162,7 +162,7 @@ export default function ConfigPage() {
                   </FormLabel>
                   <FormControl>
                     <Input
-                      placeholder="123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11"
+                      placeholder="Enter Telegram bot token"
                       {...field}
                       className="bg-background/60 font-mono text-sm rounded-none border-[color:var(--terminal-border-soft)] focus-visible:ring-primary"
                     />
